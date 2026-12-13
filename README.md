@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**TheNetherHex/TheNetherHex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет, я hex00 (TheNetherHex) 👋
 
-Here are some ideas to get you started:
+**Minecraft Mod Developer • Vibe Coder • Изучаю Java**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Делаю моды для Minecraft и выкладываю их в открытый доступ.
+
+<br>
+
+[![Поддержать на Boosty](https://shields.io)](https://boosty.to/hex00/donate)
+
+</div>
+
+---
+
+### 🛠 Мой стек и инструменты
+![Java](https://shields.io)
+![Fabric](https://shields.io)
+![Gradle](https://shields.io)
+![IntelliJ IDEA](https://shields.io)
+![Git](https://shields.io)
+
+### 🎮 Мои проекты
+* **[Mob Sounds Reaction](https://github.com/TheNetherHex/mob-sounds-reaction)** — мод для Minecraft, добавляющий реакции мобов на звуки.
+
+---
+
+<div align="center">
+
+### 🍜 Понравились моды?
+Буду благодарен за любую поддержку — **[закинуть на дошик на Boosty](https://boosty.to/hex00/donate)**!
+
+</div>
