@@ -2,7 +2,7 @@
 
 # Привет, я hex00 (TheNetherHex) 👋
 
-**Minecraft Mod Developer • Vibe Coder • Изучаю Java**
+**Minecraft Mod Developer • Вайб кодер • Изучаю Java**
 
 Делаю моды для Minecraft и выкладываю их в открытый доступ.
 
