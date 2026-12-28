@@ -45,7 +45,8 @@
 
   <p>
     <b>Mob Sounds Reaction</b> — мод для Minecraft, который добавляет реакции агрессивных мобов на звуки<br/>
-    <b>Chat Keeper</b> — мод для Minecraft, который добавляет удобный архиватор и менеджер логов для чата
+    <b>Chat Keeper</b> — мод для Minecraft, который добавляет удобный архиватор и менеджер логов для чата<br/>
+    <b>2D Chess Mod</b> — мод для Minecraft, который добавляет полноценные 2D-шахматы с ботами и онлайном прямо в окне игры
   </p>
 
   <table>
@@ -66,6 +67,17 @@
         <br/><br/>
         <a href="https://github.com/TheNetherHex/Chat-Keeper">
           <img src="https://img.shields.io/badge/GitHub-chat--keeper-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0B2E" alt="Репозиторий Chat Keeper" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="https://github.com/TheNetherHex/2D-Chess-Mod">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheNetherHex&repo=2D-Chess-Mod&bg_color=0D1117&title_color=FF5500&icon_color=9D4EDD&text_color=E2E8F0&border_color=52A535&border_radius=10&show_owner=true" alt="2D Chess Mod" />
+        </a>
+        <br/><br/>
+        <a href="https://github.com/TheNetherHex/2D-Chess-Mod">
+          <img src="https://img.shields.io/badge/GitHub-2D--Chess--Mod-52A535?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0B2E" alt="Репозиторий 2D Chess Mod" />
         </a>
       </td>
     </tr>
