@@ -51,20 +51,20 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/TheNetherHex/mob-sounds-reaction">
+        <a href="https://github.com/TheNetherHex/Mob-Sounds-Reaction">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheNetherHex&repo=mob-sounds-reaction&bg_color=0D1117&title_color=FF5500&icon_color=9D4EDD&text_color=E2E8F0&border_color=FF5500&border_radius=10&show_owner=true" alt="Mob Sounds Reaction" />
         </a>
         <br/><br/>
-        <a href="https://github.com/TheNetherHex/mob-sounds-reaction">
+        <a href="https://github.com/TheNetherHex/Mob-Sounds-Reaction">
           <img src="https://img.shields.io/badge/GitHub-mob--sounds--reaction-FF5500?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0B2E" alt="Репозиторий Mob Sounds Reaction" />
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/TheNetherHex/chat-keeper">
+        <a href="https://github.com/TheNetherHex/Chat-Keeper">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheNetherHex&repo=chat-keeper&bg_color=0D1117&title_color=FF5500&icon_color=9D4EDD&text_color=E2E8F0&border_color=9D4EDD&border_radius=10&show_owner=true" alt="Chat Keeper" />
         </a>
         <br/><br/>
-        <a href="https://github.com/TheNetherHex/chat-keeper">
+        <a href="https://github.com/TheNetherHex/Chat-Keeper">
           <img src="https://img.shields.io/badge/GitHub-chat--keeper-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0B2E" alt="Репозиторий Chat Keeper" />
         </a>
       </td>
